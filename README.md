@@ -51,7 +51,6 @@ Founder of **MiMusik**, a retired product that created **personalized songs** fo
 ## 📫 Let’s Connect
 
 - 💼 [LinkedIn](https://linkedin.com/in/miguel-garcia-info/)
-- 📧 Email: mags.1317@gmail.com
 - 🐦 Follow me on X for tech, science, and sports insights!
 
 ---
